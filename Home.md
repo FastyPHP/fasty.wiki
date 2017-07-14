@@ -1,1 +1,4 @@
-Welcome to the fasty wiki!
+# Fasty - the fast and simple PHP framework
+
+1. [Installation](https://github.com/FastyPHP/fasty/wiki/Installation)
+1. [Routing](https://github.com/FastyPHP/fasty/wiki/Routing)
