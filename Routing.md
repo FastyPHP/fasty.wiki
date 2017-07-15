@@ -47,8 +47,6 @@ class Web
 
 Navigate to your domain and you should see a "Hello world!" message<br/>
 
-### End
+### Next
 
-There's not much more to it, it's easy as that !
-
-Next: [Displaying views using Fasty's template engine](#)
+[Displaying views using Fasty's template engine](https://github.com/FastyPHP/fasty/wiki/Views)
