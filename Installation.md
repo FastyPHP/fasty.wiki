@@ -15,4 +15,5 @@ Or download the latest stable release
 
 Fasty doesn't require any console work on its own but it needs it for the initial installation
 
-Next: [Creating routes using Fasty's route engine](https://github.com/FastyPHP/fasty/wiki/Routing)
+### Next
+[Creating routes using Fasty's route engine](https://github.com/FastyPHP/fasty/wiki/Routing)
