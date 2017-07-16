@@ -5,7 +5,9 @@ Installing Fasty is **super** easy, just follow the steps bellow
 
 > composer create-project fasty/framework project_name
 
-Or download the latest stable release
+Or download the latest stable release (https://github.com/FastyPHP/fasty/releases) and then run
+
+> composer install
 
 1. Set the web servers root directory to the /Public folder
 1. Open console/command prompt and cd into the Fasty root folder
